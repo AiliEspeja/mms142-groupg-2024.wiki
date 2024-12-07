@@ -6,6 +6,21 @@
 
 ## OUR TEAM
 [Insert more content about our team, how we decided to delegate tasks, our important timelines and other notable ways we streamlined this project]
+Research:
+Alliyah 
+Jennifer
+
+Writing:
+Chey
+Pauleen
+Maricris
+Aileen
+
+Github:
+Jeo
+Aili
+Erin
+
 
 ## RESEARCH & WRITING
 * Link to our paper:
