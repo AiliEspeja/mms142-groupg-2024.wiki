@@ -35,8 +35,32 @@ Important Dates:
 * Link to our paper:
 * Link to our content: 
 
-Our research revolves around four major topics of interests... yada yada yada 
-[Insert more information and content of our research]
+Research Topics:
+* Understanding Disruptive Technologies
+* Grab's Role in Changing Urban Consumer Habits
+* Consumer Behavior Before Grab
+* Limited Food and Package Delivery Options
+* Behavioral Shifts
+* Increased Use of Cashless Payments
+* Lifestyle Impacts
+* Key User Demographics
+* Economic Effects
+* Job Creation
+* Partnerships with Businesses and Local Enterprises
+* Decline in Traditional Taxi Usage
+* Social and Urban Impacts
+* Regulatory and Labor Issues
+* Environmental Impact
+
+Writing Content:
+* Home/Overview
+* What is Disruptive Technology?
+* What are some Examples?
+* What is Grab?
+* How were things before Grab?
+* How is Grab a Disruptive Technology?
+* Aftereffects/Outcome
+
 
 
 ## DESIGNING & ENCODING 
