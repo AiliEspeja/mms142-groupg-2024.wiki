@@ -5,7 +5,6 @@
 ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
 
 ## OUR TEAM
-[Insert more content about our team, how we decided to delegate tasks, our important timelines and other notable ways we streamlined this project]
 
 Research:
 Alliyah 
@@ -21,6 +20,15 @@ Github:
 Jeo
 Aili
 Erin
+
+Important Dates:
+* November 25: Meeting of Research Team with all representatives
+* November 26: Deadline for Research
+* November 27: Meeting for Writer's Team
+* November 29: Deadline for Writers' Content
+* December 1: Meeting for GitHub Team
+* December 5: Soft Deadline for GitHub Page
+* December 8: HARD DEADLINE!
 
 
 ## RESEARCH & WRITING
